@@ -7,7 +7,7 @@ const Reading = require('./models/Reading');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const MONGODB_URI = process.env.MONGODB_URI;
+const MONGODB_URI="mongodb+srv://user1:TestPass1234@sit314.wd0ybwp.mongodb.net/?retryWrites=true&w=majority";
 
 // --- DB connect ---
 mongoose
